@@ -15,33 +15,27 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
 
 ## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [SaaS/Hosted Platforms](#saashosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
+## Sector Overview & Market Dynamics
+
+The global construction estimating software market is estimated at **$1.7B–$3.07B in 2026** (up from ~$1.5B–$2.35B in 2025), growing at an **8%–12.6% CAGR** driven by cloud adoption and AI-assisted takeoffs. The sector is **moderately fragmented**: while enterprise contracts are concentrated among major ecosystem players (Trimble, Sage, Autodesk, Procore), the SME and trade-specific market remains highly competitive with many specialized and regional vendors.
+
 ## SaaS/Hosted Platforms
 
-- **[Sage Estimating](https://www.sage.com/)**  
-  **The enterprise standard for construction estimating.** **$365 per user/month**; no free trial. Users praise accuracy with regional material and labor rates, but pricing is widely perceived as higher than competitors—a barrier for smaller firms [citation:4].
-
-- **[PlanSwift](https://www.planswift.com/)**  
-  **Takeoff and estimating in one tool with AI assistance.** **14-day free trial**, no credit card. **Essential: $2,000/year per seat** (drops to $1,500 for 2+ seats); **Core: $3,000/year** adds Auto Takeoff AI that builds a first-pass takeoff automatically [citation:5]. Best for estimators wanting IDM-style speed with a proven desktop workflow.
-
-- **[STACK](https://stackct.com/)**  
-  **Cloud-native takeoff and estimating with a genuine free tier.** **Free forever**: 1 active project/month, 300 plan pages, 50 measurements [citation:6]. **Premium: $299/user/month annual** (unlimited projects, AI Takeoffs, STACK IQ); **Pro: $349/user/month** adds worksheet-style estimating, regional BNI cost library, and ERP connectors [citation:6]. Best for teams wanting cloud collaboration without upfront commitment.
-
-- **[RSMeans Data Online](https://www.rsmeans.com/)**  
-  **The industry-standard cost database, available as a subscription.** **Core: $346.80/year** (unit costs, current year); **Complete: $891.65/year** (assemblies, square foot models, 3 years history); **Complete Plus: $5,077.05/year** adds ML-powered predictive costs [citation:9]. Positioned for estimators needing trusted regional cost data to feed into their own estimating process.
-
-- **[Trimble Accubid Classic](https://www.trimble.com/)**  
-  **Electrical contractor estimating with a deep material database.** **$2,000 one-time** flat rate. Includes 40,000+ items, 9,500 assemblies, and live bi-directional link to Trimble LiveCount graphical takeoff [citation:13]. Best for electrical specialists wanting a proven, one-time-purchase desktop tool.
-
-- **[Clear Estimates](https://www.clearestimates.com/)**  
-  **Remodeling-focused estimating with AI and a 30-day trial.** **Standard: $59/month annual ($79 monthly)**; **Pro: $99/month annual ($119 monthly)** adds AI that creates custom parts and attaches photos/plans [citation:11]. No contract, cancel anytime. Best for remodeling contractors wanting affordable, AI-assisted estimating.
-
-- **[Contractor Foreman](https://contractorforeman.com/)**  
-  **All-in-one construction management with estimating built in.** **Basic: $49/month** (1 user); **Standard: $105** (3 users); **Plus: $166** (8 users); **Pro: $221** (15 users); **Unlimited: $332** [citation:12]. 30-day free trial and 100-day money-back guarantee. Best for small contractors wanting estimating alongside project management.
+| Product | Company Size (Revenue / Valuation) | Pricing | Free Tier / Trial Limits | Overview |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Trimble Accubid Classic](https://www.trimble.com/)** | **$3.59B** FY2025 revenue (Trimble Inc.) | **$2,000** one-time flat rate | No public self-serve free trial; sales-provisioned evaluation/demo on request | Electrical contractor estimating with 40,000+ items, 9,500 assemblies, and live bi-directional link to Trimble LiveCount graphical takeoff. |
+| **[Sage Estimating](https://www.sage.com/)** | **~$3.3B** (£2.51B FY2025 revenue, The Sage Group) | **$365/user/month** | No self-serve free trial; guided test drives & demos via sales/partners | Enterprise standard for construction estimating with regional material and labor rate databases. |
+| **[RSMeans Data Online](https://www.rsmeans.com/)** | **Fortive subsidiary** (Gordian; powers $391B+ estimated project volume) | **$346.80/year** (Core); **$891.65/year** (Complete); **$5,077.05/year** (Complete Plus) | **30-day free trial** (unit costs, assemblies, location adjustments; export downloads restricted) | Industry-standard construction cost database with assemblies, square foot models, and ML-powered predictive costs. |
+| **[PlanSwift](https://www.planswift.com/)** | **~$120M–$195M** est. parent revenue (ConstructConnect; acquired for $632M) | **$2,000/year** per seat (Essential; $1,500 for 2+ seats); **$3,000/year** (Core) | **14-day free trial** (full Essential/Core features, no credit card) | Takeoff and estimating in one desktop tool with Auto Takeoff AI for fast first-pass takeoffs. |
+| **[STACK](https://stackct.com/)** | **~$30M–$45M** est. ARR ($9.3M venture funding) | **$299/user/month** annual (Premium); **$349/user/month** (Pro) | **Free forever**: 1 active project/month, 300 plan pages, 50 measurements | Cloud-native takeoff and estimating with AI Takeoffs, STACK IQ, BNI cost library, and ERP connectors. |
+| **[Contractor Foreman](https://contractorforeman.com/)** | **Private** (thousands of active subscribers) | **$49/month** (Basic, 1 user); **$105/mo** (Standard, 3); **$166/mo** (Plus, 8); **$221/mo** (Pro, 15); **$332/mo** (Unlimited) | **30-day free trial** + 100-day money-back guarantee (full tier access) | All-in-one construction management with built-in estimating, job costing, scheduling, and QuickBooks integration. |
+| **[Clear Estimates](https://www.clearestimates.com/)** | **Private** (bootstrapped SMB SaaS) | **$59/month** annual ($79/mo monthly, Standard); **$99/mo** annual ($119/mo monthly, Pro) | **30-day free trial** (full access, no contract) | Remodeling-focused estimating with AI-assisted custom parts and RSMeans-backed regional pricing. |
 
 ## Open-Source GitHub Projects
 
