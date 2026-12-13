@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Construction-Cost-Estimating/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Construction-Cost-Estimating?style=for-the-badge&color=F59E0B" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Construction-Cost-Estimating/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Construction-Cost-Estimating?style=for-the-badge&color=F59E0B" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -49,18 +49,18 @@ The global construction estimating software market is estimated at **$1.7B–$3.
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell)** [![GitHub stars](https://img.shields.io/github/stars/IfcOpenShell/IfcOpenShell?style=social&color=white)](https://github.com/IfcOpenShell/IfcOpenShell/stargazers)  
+- **[IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell)** [![GitHub_Stars](https://img.shields.io/github/stars/IfcOpenShell/IfcOpenShell?style=social&color=white)](https://github.com/IfcOpenShell/IfcOpenShell/stargazers)  
   **The foundational open-source IFC toolkit and 5D BIM engine (with Bonsai / BlenderBIM).** **LGPL-3.0**, Python & C++. Enables automated quantity takeoff (QTO), cost scheduling, and 5D BIM workflows directly from open IFC models without proprietary CAD licenses.
 
-- **[OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP)** [![GitHub stars](https://img.shields.io/github/stars/datadrivenconstruction/OpenConstructionERP?style=social&color=white)](https://github.com/datadrivenconstruction/OpenConstructionERP/stargazers)  
+- **[OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP)** [![GitHub_Stars](https://img.shields.io/github/stars/datadrivenconstruction/OpenConstructionERP?style=social&color=white)](https://github.com/datadrivenconstruction/OpenConstructionERP/stargazers)  
   **Complete self-hosted open-source construction estimating & BOQ platform.** **AGPL-3.0**, **free forever**. Includes an embedded PostgreSQL database (`pip install openconstructionerp`), hierarchical BOQ editor, CAD/BIM takeoff (RVT, IFC, DWG, DGN), AI estimation, **120,000+ cost items** across 40+ markets, and **30+ regional standards** (DIN 276, NRM, GAEB, MasterFormat, GB/T 50500).
 
-- **[YOLOplan](https://github.com/DynMEP/YOLOplan)** [![GitHub stars](https://img.shields.io/github/stars/DynMEP/YOLOplan?style=social&color=white)](https://github.com/DynMEP/YOLOplan/stargazers)  
+- **[YOLOplan](https://github.com/DynMEP/YOLOplan)** [![GitHub_Stars](https://img.shields.io/github/stars/DynMEP/YOLOplan?style=social&color=white)](https://github.com/DynMEP/YOLOplan/stargazers)  
   **Open-source symbol detection and counting for MEP drawings.** **Python**, uses **YOLO11** object detection on PDF, images, and CAD files to automate quantity takeoff for electrical, HVAC, and other MEP trades.
 
-- **[debim](https://github.com/PRIDA-TAKON/debim)** [![GitHub stars](https://img.shields.io/github/stars/PRIDA-TAKON/debim?style=social&color=white)](https://github.com/PRIDA-TAKON/debim/stargazers)  
+- **[debim](https://github.com/PRIDA-TAKON/debim)** [![GitHub_Stars](https://img.shields.io/github/stars/PRIDA-TAKON/debim?style=social&color=white)](https://github.com/PRIDA-TAKON/debim/stargazers)  
   **Git-native, AI-agent-ready declarative QTO and costing engine.** **Python**, uses YAML manifests (`project.debim`) to compute deterministic quantities (`debim qto`), map unit prices (`debim cost`), and expose `debim_qto` / `debim_cost` via an **MCP server** for AI agents.
 
 ### 🧩 Additional Open-Source & CLI Options
